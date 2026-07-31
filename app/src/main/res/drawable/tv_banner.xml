@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <!-- Placeholder TV home-screen banner (required size 320x180dp). This is a plain color
+         panel with no baked-in text/logo -- replace with real branded artwork before
+         publishing, since Fire TV does not overlay the app name on top of a custom banner. -->
+    <path
+        android:fillColor="#101433"
+        android:pathData="M0,0h320v180h-320z" />
+    <path
+        android:fillColor="#3D5AFE"
+        android:pathData="M0,168h320v12h-320z" />
+</vector>
