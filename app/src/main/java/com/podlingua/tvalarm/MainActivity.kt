@@ -74,13 +74,21 @@ fun MainScreen() {
             verticalArrangement = Arrangement.Center
         ) {
             Text(
-                text = "TV Alarm",
+                text = "WakeTV",
                 color = Color.White,
-                fontSize = 48.sp,
+                fontSize = 60.sp,
                 fontWeight = FontWeight.Bold
             )
 
-            Spacer(modifier = Modifier.height(48.dp))
+            Spacer(modifier = Modifier.height(16.dp))
+
+            Text(
+                text = "Wake up watching cartoons",
+                color = Color(0xFFB0B0B0),
+                fontSize = 28.sp
+            )
+
+            Spacer(modifier = Modifier.height(64.dp))
 
             TvButton(
                 text = "Open Pluto TV",
@@ -122,8 +130,8 @@ fun TvButton(text: String, onClick: () -> Unit) {
         onClick = onClick,
         interactionSource = interactionSource,
         modifier = Modifier
-            .height(72.dp)
-            .widthIn(min = 320.dp)
+            .height(88.dp)
+            .widthIn(min = 420.dp)
             .border(
                 width = if (isFocused) 4.dp else 0.dp,
                 color = if (isFocused) Color.White else Color.Transparent
@@ -132,6 +140,6 @@ fun TvButton(text: String, onClick: () -> Unit) {
             containerColor = if (isFocused) Color(0xFF3D5AFE) else Color(0xFF1E2A78)
         )
     ) {
-        Text(text = text, fontSize = 28.sp)
+        Text(text = text, fontSize = 32.sp)
     }
 }
